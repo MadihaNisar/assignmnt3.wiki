@@ -60,7 +60,10 @@ As the complexity of database increases, the skill required by the RDBMS adminis
 Complex queries require sophisticated processing power.Although a database with external data sources or very complex data structure may require more powerful servers to return results within an acceptable response time.
 
 ### NON-RELATIONAL DATABASE
-The non-relational database is the object base database, document base database. it is also called non-sql database.The term non-relational database system refers to any database that does not have a schema bound tabular model (the model used by RDBMS)   
+The non-relational database is the object base database, document base database. it is also called non-sql database.The term non-relational database system refers to any database that does not have a schema bound tabular model (the model used by RDBMS like sql,oracle etc)one such group of database are reffered toas non-sql database(stands for not only sql) and is the fastest growing out of the lot.MongoDB, is a NO SQL database.
+### Advantages of Non-relational database
+### 1. No fixed Schema
+This is the biggest advantage of no sql databases.One doesnot need to know   
 
 
 
